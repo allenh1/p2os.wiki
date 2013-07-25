@@ -7,7 +7,12 @@
  * Tutorials: [Tutorial](http://ros.org/wiki/p2os-vanderbilt/Tutorials)
 
 # About 
-This package will be maintained to work with the newest versions of ROS. It has been adapted from the original code by David Feil-Seifer. 
+This package will be maintained to work with the newest versions of ROS. It has been adapted from the original code by David Feil-Seifer. For Groovy users, the Gazebo simulation is not going to work; however, with the release of ROS Hydro, Gazebo will be up and running for both the Pioneer-3DX and Pioneer-3AT.
+
+
+
+To build the p2os driver, follow this [tutorial.](http://ros.org/wiki/p2os-vanderbilt/Tutorials/Setup) 
+
 ![Pioneer-GMapping](http://ros.org/wiki/p2os-vanderbilt?action=AttachFile&do=get&target=PioneerGMapping2.png)
 
 # Documentation 
